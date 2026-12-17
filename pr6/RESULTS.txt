@@ -1,42 +1,20 @@
-PASS unit 1
-PASS unit 2
-PASS unit 3
-PASS unit 4
-PASS unit 5
-PASS unit 6
-PASS unit 7
-PASS unit 8
-PASS unit 9
-PASS unit 10
-PASS unit 11
-PASS unit 12
-PASS unit 13
-PASS unit 14
-PASS unit 15
-PASS unit 16
-PASS unit 17
-PASS variant B no personal
-PASS variant B exact limit
-PASS variant B above limit
-Unit PASS: 20
+PASS personal highest priority
+PASS high risk
+PASS finance
+PASS IT urgent over limit
+PASS IT not urgent
+PASS ordinary urgent
+PASS ordinary standard
+PASS negative amount
+PASS null risk
+PASS priority IT urgent
+PASS priority null
+PASS priority ordinary
+Unit PASS: 12
 PASS data/1
 PASS data/2
 PASS data/3
 PASS data/4
 PASS data/5
 PASS data/6
-PASS data/7
-PASS data/8
-PASS data/9
-PASS data/10
-PASS data/11
-PASS data/12
-PASS data/13
-PASS data/14
-PASS data/15
-PASS data/16
-PASS data/17
-PASS data/18
-PASS data/19
-PASS data/20
-PASS=40 FAIL=0
+PASS=18 FAIL=0

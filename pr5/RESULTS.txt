@@ -17,30 +17,18 @@ PASS daily boundary
 PASS week 40
 PASS week 50
 PASS week below
-PASS variant A Wednesday
-PASS variant A Friday
-PASS variant B Wednesday
-PASS variant B Friday
+PASS day off parsed
+PASS day off count
+PASS day off not overtime
+PASS average excludes day off
+PASS all days off
 PASS null array
 PASS short array
 PASS spaces
-PASS negative
-Unit PASS: 27
+PASS negative below day off
+Unit PASS: 28
 PASS data/1
 PASS data/2
 PASS data/3
 PASS data/4
-PASS data/5
-PASS data/6
-PASS data/7
-PASS data/8
-PASS data/9
-PASS data/10
-PASS data/11
-PASS data/12
-PASS data/13
-PASS data/14
-PASS data/15
-PASS data/16
-PASS data/17
-PASS=44 FAIL=0
+PASS=32 FAIL=0

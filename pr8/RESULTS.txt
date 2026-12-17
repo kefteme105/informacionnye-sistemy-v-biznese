@@ -7,8 +7,8 @@ PASS 06 submit: DRAFT->SUBMITTED
 PASS 07 submit: повтор запрещён
 PASS 08 approve: SUBMITTED->APPROVED
 PASS 09 approve из DRAFT
-PASS 10 reject: причина 10 символов
-REJECTED — Недопустимо
+PASS 10 reject: причина с кодом
+REJECTED — R-001: Недопустимо
 PASS 11 reject: причина короткая
 PASS 12 reject из DRAFT
 PASS 13 cancel из DRAFT
@@ -19,10 +19,10 @@ PASS 17 complete до даты end
 PASS 18 getRejectionReason
 PASS 19 Service.findByStatus DRAFT
 PASS 20 Service: результат неизменяем
-PASS 21 Вариант 5А: end=start запрещает submit
-PASS 22 Вариант 5А: разница 1 день разрешена
-PASS 23 Вариант 5Б: addMinDuration=false
-PASS 24 Вариант 5Б: addMinDuration=true
+PASS 21 вариант 27: отсутствует код
+PASS 22 вариант 27: код извлечён
+PASS 23 вариант 27: код отсутствует
+PASS 24 вариант 27: отклонение
 PASS data/1 T-01
 PASS data/2 T-02
 PASS data/3 ожидаемая IAE
@@ -31,8 +31,6 @@ PASS data/5 ожидаемая ISE
 PASS data/6 ожидаемая ISE
 PASS data/7 T-06
 PASS data/8 ожидаемая ISE
-PASS data/9 ожидаемая ISE
-PASS data/10 V5-02
-PASS data/11 minDuration
-PASS data/12 minDuration
-ИТОГО: PASS=36, FAIL=0
+PASS data/9 V27-01
+PASS data/10 V27-02
+ИТОГО: PASS=34, FAIL=0
