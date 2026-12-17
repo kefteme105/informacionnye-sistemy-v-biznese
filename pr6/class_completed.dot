@@ -1,9 +1,11 @@
 digraph G { graph [rankdir=TB]; node [shape=box];
-a [label="ApprovalRouter\nFINANCE_LIMIT = 500000\nSECURITY_LIMIT = 100000\nroute(amount, urgent, risk, personal)\naddSecurityLevel(amount, personal)"];
-b [label="RiskLevel\nLOW, MEDIUM, HIGH"];
-c [label="ApprovalRoute\nSTANDARD, FAST_TRACK, FINANCE_REVIEW\nDIRECTOR_REVIEW, SECURITY_REVIEW"];
-d [label="SelfCheck\nunit и CSV"];
-a -> b [label="использует"];
-a -> c [label="возвращает"];
-d -> a [label="проверяет"];
+n0 [label="ApprovalRouter"];
+n1 [label="route(..., department)"];
+n2 [label="addDepartmentPriority"];
+n3 [label="ApprovalRoute, RiskLevel"];
+n4 [label="SelfCheck: проверки и CSV"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
 }

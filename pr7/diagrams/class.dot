@@ -1,17 +1,11 @@
-digraph OrderClasses {
-  graph [rankdir=LR, dpi=150, bgcolor="white", nodesep=0.5, ranksep=0.7];
-  node [shape=record, style="filled", fillcolor="#F5F9FF", color="#2F5597", fontname="Arial", fontsize=11];
-  Product [label="{Product|- id: String\l- name: String\l- price: double\l|+ Product(id,name,price)\l+ getId(): String\l+ getName(): String\l+ getPrice(): double\l}"];
-  OrderItem [label="{OrderItem|- product: Product\l- quantity: int\l|+ increase(delta): void\l+ getLineTotal(): double\l+ getQuantity(): int\l}"];
-  Order [label="{Order|- employee: Employee\l- items: List<OrderItem>\l- status: OrderStatus\l|+ addProduct(...): void\l+ removeProduct(id): void\l+ total(): double\l+ confirm(): void\l+ getItems(): List\l}"];
-  Service [label="{OrderService|stateless|+ createOrder(...): Order\l+ addProduct(...): void\l+ confirm(...): void\l+ addPriceCategory(Product): String\l}"];
-  Employee [label="{Employee (record)|id: String\lfullName: String\l}"];
-  Status [label="{OrderStatus|DRAFT\lCONFIRMED\l}"];
-  SelfCheck [label="{SelfCheck|+ main(args): void\l28 unit + 11 data checks\l}"];
-  OrderItem -> Product [label="1"];
-  Order -> OrderItem [label="contains 0..*", arrowhead=diamond];
-  Order -> Employee [label="1"];
-  Order -> Status [label="uses"];
-  Service -> Order [label="coordinates"];
-  SelfCheck -> Service [label="tests", style=dashed];
+digraph G { graph [rankdir=TB]; node [shape=box];
+n0 [label="Order"];
+n1 [label="items и history"];
+n2 [label="addProduct / removeProduct"];
+n3 [label="confirm / getHistory"];
+n4 [label="addHistorySize"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
 }

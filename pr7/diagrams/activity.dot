@@ -1,22 +1,11 @@
-digraph OrderActivity {
-  graph [rankdir=TB, dpi=150, bgcolor="white", nodesep=0.35, ranksep=0.45];
-  node [shape=box, style="rounded,filled", fillcolor="#EAF2FF", color="#2F5597", fontname="Arial", fontsize=13];
-  edge [color="#34495E", fontname="Arial", fontsize=11];
-  start [shape=circle, label="", width=0.25, fillcolor="#2F5597"];
-  draft [label="Check status == DRAFT"];
-  product [label="Product already validated\nVariant 5: price > 100"];
-  search [label="Find item with the same product id"];
-  found [shape=diamond, label="Found?", fillcolor="#FFF2CC"];
-  increase [label="Increase existing quantity\n(validate 1..100)"];
-  create [label="Create new OrderItem\n(validate 1..100)"];
-  finish [shape=doublecircle, label="", width=0.28, fillcolor="#70AD47"];
-  error [label="Throw exception", fillcolor="#FCE4D6", color="#C00000"];
-  start -> draft;
-  draft -> product [label="yes"];
-  draft -> error [label="confirmed"];
-  product -> search -> found;
-  found -> increase [label="yes"];
-  found -> create [label="no"];
-  increase -> finish;
-  create -> finish;
+digraph G { graph [rankdir=TB]; node [shape=box];
+n0 [label="Создать заказ"];
+n1 [label="Добавить или удалить позиции"];
+n2 [label="Записать действие в history"];
+n3 [label="Подтвердить непустой заказ"];
+n4 [label="Записать confirm; вернуть историю"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
 }
