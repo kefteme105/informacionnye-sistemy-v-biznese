@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+r [label="BookingRepository\nsave, findByRoom, findAll"];
+s [label="BookingService\nbook, isAvailable, overlaps\naddBusyRoomsAt"];
+b [label="Booking\nid, roomId, start, end"];
+s -> r [label="читает и сохраняет"];
+s -> b [label="создаёт"];
+}
