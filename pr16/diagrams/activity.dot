@@ -1,0 +1,17 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+a [label="Ограничить poolSize: 1–8\nСоздать фиксированный пул"];
+b [label="Создать Callable на документ\nsubmit → Future"];
+c [label="Future.get()"];
+d [label="Успех: registerSuccess()"];
+e [label="Ошибка: registerError()\nSystem.err FAILED"];
+f [label="Остались Future?"];
+g [label="finally: shutdown, awaitTermination\nВернуть BatchResult"];
+a -> b [label=""];
+b -> c [label=""];
+c -> d [label="успех"];
+c -> e [label="исключение"];
+d -> f [label=""];
+e -> f [label=""];
+f -> c [label="да"];
+f -> g [label="нет"];
+}

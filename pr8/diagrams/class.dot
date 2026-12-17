@@ -1,0 +1,12 @@
+digraph TripClasses {
+  graph [rankdir=LR, dpi=150, bgcolor="white", nodesep=0.6, ranksep=0.8];
+  node [shape=record, style="filled", fillcolor="#F5F9FF", color="#2F5597", fontname="Arial", fontsize=11];
+  Trip [label="{BusinessTrip|- id: String\l- start: LocalDate\l- end: LocalDate\l- status: TripStatus\l- rejectionReason: String\l|+ submit(): void\l+ approve(): void\l+ reject(reason): void\l+ cancel(): void\l+ complete(): void\l+ getters\l}"];
+  Status [label="{TripStatus|DRAFT\lSUBMITTED\lAPPROVED\lREJECTED\lCANCELLED\lCOMPLETED\l}"];
+  Service [label="{BusinessTripService|- trips: List<BusinessTrip>\l|+ create(...): BusinessTrip\l+ findByStatus(...): List\l+ addMinDuration(trip): boolean\l}"];
+  SelfCheck [label="{SelfCheck|+ main(args): void\l24 unit + 12 data checks\l}"];
+  Trip -> Status [label="uses"];
+  Service -> Trip [label="stores 0..*", arrowhead=diamond];
+  SelfCheck -> Service [label="tests", style=dashed];
+  SelfCheck -> Trip [label="tests", style=dashed];
+}

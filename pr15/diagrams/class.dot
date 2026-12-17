@@ -1,0 +1,18 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+s [label="NotificationService\nnotify(request)"];
+f [label="ChannelFactory\nget(type)"];
+i [label="«interface» NotificationChannel\nsupports(request), send(request)"];
+r [label="NotificationRequest\nNotificationResult (record)"];
+e [label="EmailChannel"];
+m [label="SmsChannel"];
+t [label="InternalChannel"];
+c [label="SelfCheck\naddCascadeCount(result)"];
+s -> f [label="DI"];
+s -> i [label="делегирует"];
+s -> r [label="использует"];
+f -> i [label="создаёт"];
+e -> i [label="implements"];
+m -> i [label="implements"];
+t -> i [label="implements"];
+c -> m [label="тесты"];
+}

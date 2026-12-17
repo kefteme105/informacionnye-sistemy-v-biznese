@@ -1,0 +1,13 @@
+id;start;end;action;expected
+# Базовые сценарии
+T-01;2026-10-10;2026-10-12;SUBMIT;OK:status=SUBMITTED
+T-02;2026-10-15;2026-10-20;SUBMIT;OK:status=SUBMITTED
+T-03;2026-10-12;2026-10-10;SUBMIT;SKIP:start must be <= end
+;2026-10-10;2026-10-12;SUBMIT;SKIP:id is null or blank
+T-04;2026-10-10;2026-10-12;APPROVE;ERROR:IllegalStateException
+T-05;2026-10-10;2026-10-12;REJECT;ERROR:IllegalStateException
+T-06;2026-10-10;2026-10-12;CANCEL;OK:status=CANCELLED
+T-07;2026-10-10;2026-10-12;COMPLETE;ERROR:IllegalStateException
+# Вариант 27: причиной управляет отдельный метод reject
+V27-01;2026-12-01;2026-12-01;SUBMIT;OK:status=SUBMITTED
+V27-02;2026-12-01;2026-12-02;SUBMIT;OK:status=SUBMITTED

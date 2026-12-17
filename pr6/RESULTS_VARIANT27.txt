@@ -1,0 +1,20 @@
+PASS personal highest priority
+PASS high risk
+PASS finance
+PASS IT urgent over limit
+PASS IT not urgent
+PASS ordinary urgent
+PASS ordinary standard
+PASS negative amount
+PASS null risk
+PASS priority IT urgent
+PASS priority null
+PASS priority ordinary
+Unit PASS: 12
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS=18 FAIL=0

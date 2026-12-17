@@ -1,0 +1,34 @@
+PASS parse ok
+PASS parse error 1
+PASS parse error 2
+PASS parse error 3
+PASS parse error 4
+PASS parse error 5
+PASS parse error 6
+PASS total typical
+PASS total min
+PASS total max
+PASS average typical
+PASS average equal
+PASS average fractional
+PASS no overtime
+PASS two days
+PASS daily boundary
+PASS week 40
+PASS week 50
+PASS week below
+PASS day off parsed
+PASS day off count
+PASS day off not overtime
+PASS average excludes day off
+PASS all days off
+PASS null array
+PASS short array
+PASS spaces
+PASS negative below day off
+Unit PASS: 28
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS=32 FAIL=0

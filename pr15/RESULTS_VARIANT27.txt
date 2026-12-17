@@ -1,0 +1,41 @@
+PASS record
+PASS email valid
+PASS email invalid
+PASS email send
+PASS sms valid
+PASS sms invalid
+PASS sms send
+PASS internal valid
+PASS internal invalid
+PASS factory email
+PASS factory SMS
+PASS factory internal
+PASS service email
+PASS service invalid SMS
+PASS service blank internal
+PASS service null type
+PASS service empty message
+PASS DI fake
+PASS 27A first succeeds
+PASS 27A second succeeds
+PASS 27A third succeeds
+PASS 27A all fail
+PASS 27B zero
+PASS 27B one
+PASS 27B two
+PASS 27B ordinary
+Unit PASS: 26
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/9
+PASS data/10
+PASS data/11
+PASS data/12
+PASS data/13
+PASS=39 FAIL=0

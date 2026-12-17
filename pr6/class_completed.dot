@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+a [label="ApprovalRouter\nFINANCE_LIMIT = 500000\nSECURITY_LIMIT = 100000\nroute(amount, urgent, risk, personal)\naddSecurityLevel(amount, personal)"];
+b [label="RiskLevel\nLOW, MEDIUM, HIGH"];
+c [label="ApprovalRoute\nSTANDARD, FAST_TRACK, FINANCE_REVIEW\nDIRECTOR_REVIEW, SECURITY_REVIEW"];
+d [label="SelfCheck\nunit и CSV"];
+a -> b [label="использует"];
+a -> c [label="возвращает"];
+d -> a [label="проверяет"];
+}

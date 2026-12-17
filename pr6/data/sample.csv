@@ -1,0 +1,7 @@
+amount;urgent;risk;personal;department;expected
+10000;true;LOW;true;HR;SECURITY_REVIEW
+10000;true;HIGH;false;HR;DIRECTOR_REVIEW
+600000;true;LOW;false;IT;FAST_TRACK
+600000;false;LOW;false;IT;FINANCE_REVIEW
+10000;false;LOW;false;HR;STANDARD
+-1;true;LOW;false;IT;ERROR

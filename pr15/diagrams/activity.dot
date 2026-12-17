@@ -1,0 +1,18 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+a [label="Получить запрос, проверить тип и текст"];
+b [label="Фабрика get(type)\nвыбирает канал"];
+c [label="supports() и send()"];
+d [label="Успешная отправка?"];
+e [label="Вернуть success=true"];
+f [label="Есть следующий канал?"];
+g [label="Вернуть success=false"];
+h [label="Переключить канал"];
+a -> b [label=""];
+b -> c [label=""];
+c -> d [label=""];
+d -> e [label="да"];
+d -> f [label="нет"];
+f -> g [label="нет"];
+f -> h [label="да"];
+h -> b [label="повтор"];
+}

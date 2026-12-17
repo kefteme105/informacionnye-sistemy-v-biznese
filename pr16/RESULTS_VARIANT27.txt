@@ -1,0 +1,48 @@
+PASS record
+PASS checksum
+PASS negative
+PASS 3 successes
+FAILED X: first
+FAILED Y: second
+PASS 2 errors
+PASS atomic four
+PASS pool 0 -> 1
+PASS pool 20 -> 8
+PASS empty
+PASS one doc
+PASS four docs
+FAILED bad: size
+PASS isolated failure
+PASS shutdown
+FAILED <null>: id
+PASS null id
+PASS 100 docs
+PASS PDF
+PASS UNKNOWN
+PASS repeat
+PASS 27A success no log
+FAILED ERR1: size
+FAILED ERR2: size
+PASS 27A logged both
+PASS 27B count zero
+PASS 27B count two
+Unit PASS: 22
+PASS data/9
+FAILED D5: size
+FAILED : id
+FAILED ERR1: size
+FAILED ERR2: size
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/10
+PASS data/11
+PASS data/12
+PASS data/13
+CSV batch: success=8 errors=4 logged=4
+PASS=35 FAIL=0

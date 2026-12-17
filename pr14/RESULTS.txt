@@ -1,0 +1,46 @@
+PASS 1 EmployeePerformance[salary=100000.0, kpiPercent=0.0, rating=4, years=2] -> 5000.0
+PASS 2 EmployeePerformance[salary=100000.0, kpiPercent=74.99, rating=4, years=2] -> 5000.0
+PASS 3 EmployeePerformance[salary=100000.0, kpiPercent=75.0, rating=4, years=2] -> 15000.0
+PASS 4 EmployeePerformance[salary=100000.0, kpiPercent=75.01, rating=4, years=2] -> 15000.0
+PASS 5 EmployeePerformance[salary=100000.0, kpiPercent=79.99, rating=4, years=2] -> 15000.0
+PASS 6 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=2] -> 15000.0
+PASS 7 EmployeePerformance[salary=100000.0, kpiPercent=100.0, rating=4, years=2] -> 15000.0
+PASS 8 EmployeePerformance[salary=100000.0, kpiPercent=-1.0, rating=4, years=2] -> invalid KPI
+PASS 9 EmployeePerformance[salary=100000.0, kpiPercent=101.0, rating=4, years=2] -> invalid KPI
+PASS 10 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=0, years=2] -> invalid rating
+PASS 11 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=6, years=2] -> invalid rating
+PASS 12 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=1, years=0] -> 15000.0
+PASS 13 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=5, years=2] -> 20000.0
+PASS 14 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=5] -> 15000.0
+PASS 15 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=6] -> 17000.0
+PASS 16 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=5, years=6] -> 22000.0
+PASS 17 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=-1] -> invalid years
+PASS 18 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=0] -> 15000.0
+PASS 19 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=2] -> 15000.0
+PASS 20 EmployeePerformance[salary=0.0, kpiPercent=75.0, rating=4, years=2] -> 0.0
+PASS 21 EmployeePerformance[salary=0.0, kpiPercent=100.0, rating=5, years=6] -> 0.0
+PASS 22 EmployeePerformance[salary=-1.0, kpiPercent=75.0, rating=4, years=2] -> invalid salary
+Unit PASS: 22
+PASS 23 EmployeePerformance[salary=100000.0, kpiPercent=0.0, rating=4, years=2] -> 5000.0
+PASS 24 EmployeePerformance[salary=100000.0, kpiPercent=74.99, rating=4, years=2] -> 5000.0
+PASS 25 EmployeePerformance[salary=100000.0, kpiPercent=75.0, rating=4, years=2] -> 15000.0
+PASS 26 EmployeePerformance[salary=100000.0, kpiPercent=75.01, rating=4, years=2] -> 15000.0
+PASS 27 EmployeePerformance[salary=100000.0, kpiPercent=79.99, rating=4, years=2] -> 15000.0
+PASS 28 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=2] -> 15000.0
+PASS 29 EmployeePerformance[salary=100000.0, kpiPercent=100.0, rating=4, years=2] -> 15000.0
+PASS 30 EmployeePerformance[salary=100000.0, kpiPercent=-1.0, rating=4, years=2] -> invalid KPI
+PASS 31 EmployeePerformance[salary=100000.0, kpiPercent=101.0, rating=4, years=2] -> invalid KPI
+PASS 32 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=0, years=2] -> invalid rating
+PASS 33 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=6, years=2] -> invalid rating
+PASS 34 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=1, years=0] -> 15000.0
+PASS 35 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=5, years=2] -> 20000.0
+PASS 36 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=5] -> 15000.0
+PASS 37 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=6] -> 17000.0
+PASS 38 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=5, years=6] -> 22000.0
+PASS 39 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=-1] -> invalid years
+PASS 40 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=0] -> 15000.0
+PASS 41 EmployeePerformance[salary=100000.0, kpiPercent=80.0, rating=4, years=2] -> 15000.0
+PASS 42 EmployeePerformance[salary=0.0, kpiPercent=75.0, rating=4, years=2] -> 0.0
+PASS 43 EmployeePerformance[salary=0.0, kpiPercent=100.0, rating=5, years=6] -> 0.0
+PASS 44 EmployeePerformance[salary=-1.0, kpiPercent=75.0, rating=4, years=2] -> invalid salary
+Total PASS: 44

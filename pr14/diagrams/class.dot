@@ -1,0 +1,9 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+a [label="BonusCalculator\nKPI_THRESHOLD = 75\ncalculate(performance)"];
+b [label="EmployeePerformance (record)\nsalary, kpiPercent, rating, years"];
+c [label="BonusCalculatorTest\nJUnit: границы и исключения\naddZeroSalaryTest()"];
+d [label="SelfCheck\nunit и CSV"];
+c -> a [label="проверяет"];
+d -> a [label="проверяет"];
+a -> b [label="читает"];
+}

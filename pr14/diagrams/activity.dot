@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+n0 [label="Изучить бизнес-правило"];
+n1 [label="Написать тест на границу"];
+n2 [label="Запустить тест и выявить дефект"];
+n3 [label="Исправить условие KPI и валидацию"];
+n4 [label="Запустить весь набор Maven"];
+n5 [label="Подтвердить BUILD SUCCESS"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
+n4 -> n5 [label=""];
+}

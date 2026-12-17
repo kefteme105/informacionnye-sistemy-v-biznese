@@ -1,0 +1,14 @@
+type;recipient;message;expected
+EMAIL;user@example.com;hello;OK
+SMS;+79990000000;hello;OK
+INTERNAL;u-100;hello;OK
+SMS;89990000000;hello;ERROR
+INTERNAL;;hello;ERROR
+EMAIL;;hello;ERROR
+EMAIL;+79990000000;hello;OK
+EMAIL;u-100;hello;OK
+EMAIL;user@example.com;;ERROR
+OTHER;u-100;hello;ERROR
+SMS;+123456789;hello;ERROR
+SMS;+1234567890;hello;OK
+EMAIL; user@example.com;hello;ERROR

@@ -1,0 +1,38 @@
+PASS 01 Product: корректные данные
+PASS 02 Product: null id
+PASS 03 Product: blank name
+PASS 04 Product: price=0
+PASS 05 OrderItem: quantity=1
+PASS 06 OrderItem: quantity=100
+PASS 07 OrderItem: quantity=0
+PASS 08 OrderItem.increase
+PASS 09 OrderItem.increase: превышение
+PASS 10 OrderItem.getLineTotal
+PASS 11 Order: employee=null
+PASS 27 history records mutations
+PASS 27 addHistorySize
+PASS 12 Order.addProduct
+PASS 13 Order: объединение по id
+PASS 14 Order.removeProduct
+PASS 15 Order.total
+PASS 16 Order.confirm: пустой
+PASS 17 Order.confirm
+PASS 18 add после confirm
+PASS 19 remove после confirm
+PASS 20 повторный confirm
+PASS 21 getItems неизменяем
+PASS 22 OrderService.createOrder
+PASS 23 вариант 27: 100 разрешено
+PASS 24 вариант 27: история увеличивается
+PASS data/1 M01
+PASS data/2 K01
+PASS data/3 M01
+PASS data/4 ожидаемая ошибка
+PASS data/5 ожидаемая ошибка
+PASS data/6 P100
+PASS data/7 P101
+PASS data/8 L01
+PASS data/9 H01
+PASS data/10 H02
+PASS data/11 TOTAL
+ИТОГО: PASS=37, FAIL=0

@@ -1,0 +1,16 @@
+digraph TripActivity {
+  graph [rankdir=LR, dpi=150, bgcolor="white", nodesep=0.55, ranksep=0.8];
+  node [shape=ellipse, style="filled", fillcolor="#EAF2FF", color="#2F5597", fontname="Arial", fontsize=13];
+  edge [color="#34495E", fontname="Arial", fontsize=11];
+  DRAFT; SUBMITTED; APPROVED;
+  REJECTED [fillcolor="#FCE4D6"];
+  CANCELLED [fillcolor="#FCE4D6"];
+  COMPLETED [fillcolor="#E2F0D9"];
+  DRAFT -> SUBMITTED [label="submit()\nVariant 5: end > start"];
+  DRAFT -> CANCELLED [label="cancel()"];
+  SUBMITTED -> APPROVED [label="approve()"];
+  SUBMITTED -> REJECTED [label="reject(reason)\nlength >= 10"];
+  SUBMITTED -> CANCELLED [label="cancel()"];
+  APPROVED -> COMPLETED [label="complete()\ntoday >= end"];
+  APPROVED -> CANCELLED [label="cancel()"];
+}

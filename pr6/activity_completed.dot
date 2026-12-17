@@ -1,0 +1,15 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+n0 [label="Получить параметры заявки"];
+n1 [label="Проверить сумму ≥ 0 и риск"];
+n2 [label="Personal и сумма > 100 000 → SECURITY"];
+n3 [label="Personal и сумма ≤ 100 000 → STANDARD"];
+n4 [label="HIGH → DIRECTOR, сумма ≥ 500 000 → FINANCE"];
+n5 [label="urgent → FAST_TRACK, иначе STANDARD"];
+err [label="Ошибка / отклонить"];
+n0 -> n1 [label=""];
+n1 -> n2 [label=""];
+n2 -> n3 [label=""];
+n3 -> n4 [label=""];
+n4 -> n5 [label=""];
+n1 -> err [label="нет"];
+}

@@ -1,0 +1,13 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+p [label="BatchProcessor\nprocessAll(docs, poolSize)"];
+d [label="DocumentProcessor\nprocess(document)"];
+r [label="BatchResult\nAtomicInteger, ConcurrentHashMap\nregisterSuccess(), registerError()"];
+i [label="Document (record)\nid, sizeKb, type"];
+o [label="ProcessingResult (record)\ndocumentId, checksum"];
+s [label="SelfCheck\naddLoggedErrorCount()"];
+p -> d [label="Callable"];
+p -> r [label="агрегирует"];
+d -> i [label="читает"];
+d -> o [label="возвращает"];
+s -> r [label="проверяет"];
+}

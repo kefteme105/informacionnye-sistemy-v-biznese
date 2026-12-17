@@ -1,0 +1,15 @@
+productId;name;price;quantity;expected
+# Базовые корректные строки и объединение повторов
+M01;Monitor27;32990;2;OK:qty=2
+K01;Keyboard;4490;3;OK:qty=3
+M01;Monitor27;32990;1;OK:merged,qty=3
+# Ошибки входных данных
+X01;Broken;-100;1;SKIP:price must be > 100
+L03;LampMax;3000;101;SKIP:quantity must be in [1, 100]
+# Дополнительные строки варианта 27
+P100;BoundaryLow;100;1;OK:qty=1
+P101;BoundaryOk;100.01;1;OK:qty=1
+L01;Lamp;1000;1;OK:qty=1
+H01;Server;200000;2;OK:qty=2
+H02;NetworkKit;30000;1;OK:qty=1
+TOTAL;positions=7;sum=543640.01

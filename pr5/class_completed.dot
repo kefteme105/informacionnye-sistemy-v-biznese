@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=TB]; node [shape=box];
+a [label="TimesheetAnalyzer\nWORK_DAYS = 5, DAILY_NORM = 8\nWEEKLY_NORM = 40\nparseHours(), total(), average()\novertimeDays(), weeklyOvertime()\naddWeightedScore(), report()"];
+b [label="SelfCheck\ncheck(), calculate(), error()\nunit и CSV"];
+c [label="Main\nmain()"];
+b -> a [label="проверяет"];
+c -> a [label="вызывает"];
+}

@@ -1,0 +1,30 @@
+PASS 1 duration
+PASS 2 accessors
+PASS 3 separate
+PASS 4 partial
+PASS 5 touch
+PASS 6 inside
+PASS 7 free room
+PASS 8 occupied
+PASS 9 availability read only
+PASS 10 saved
+PASS 11 R1
+PASS 12 R2 14 min
+PASS 13 R2 9 hours
+PASS 14 R2 former minimum 15
+PASS 15 R2 exactly 8 hours
+PASS 16 R5
+PASS 17 R3
+PASS 18 R4 adjacent
+PASS 19 27A 29 min
+PASS 20 27A 30 min
+PASS 21 27B start inclusive
+PASS 22 27B end exclusive
+PASS 23 27B adjacent unique
+PASS 24 midnight
+Unit PASS: 24
+CSV 2 OK CSV-1
+CSV 3 OK CSV-2
+CSV 4 ERROR R3: room is not available
+CSV 5 ERROR R2: duration must be between 30 minutes and 8 hours
+CSV 6 OK CSV-5
